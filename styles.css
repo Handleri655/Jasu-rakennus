@@ -116,17 +116,19 @@ h1, h2, h3, h4 { font-family: var(--font-head); line-height: 1.18; font-weight: 
 .hero { position: relative; color: #fff; overflow: hidden; isolation: isolate; }
 .hero__bg {
   position: absolute; inset: 0; z-index: -2;
-  background:
-    radial-gradient(1100px 520px at 78% -10%, rgba(246, 166, 35, .22), transparent 60%),
-    linear-gradient(160deg, var(--navy-800) 0%, var(--navy-900) 60%, #081a2c 100%);
+  background-color: var(--navy-900);
+  background-image:
+    linear-gradient(100deg, rgba(8, 26, 44, .95) 0%, rgba(11, 33, 56, .84) 40%, rgba(11, 33, 56, .42) 100%),
+    url("assets/uudisrakentaminen.jpg");
+  background-size: cover;
+  background-position: center right;
+  background-repeat: no-repeat;
 }
 .hero__bg::after {
   content: ""; position: absolute; inset: 0;
-  background-image:
-    linear-gradient(rgba(255, 255, 255, .04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, .04) 1px, transparent 1px);
-  background-size: 56px 56px;
-  mask-image: radial-gradient(circle at 70% 20%, #000 0%, transparent 70%);
+  background:
+    radial-gradient(900px 460px at 82% -10%, rgba(246, 166, 35, .20), transparent 60%),
+    linear-gradient(0deg, rgba(8, 26, 44, .55) 0%, transparent 38%);
 }
 .hero__inner { padding: 84px 24px 96px; }
 .hero__content { max-width: 760px; }
